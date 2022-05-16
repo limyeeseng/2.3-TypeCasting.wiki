@@ -12,4 +12,5 @@ This lab has three subsections, namely:
 1.1.1 Writing a program in Java to implement implicit and explicit type casting
 1.1.2 Executing the program and verifying how the conversion of data types happen
 1.1.3 Pushing the code to your GitHub repositories
+
 [1 Type_Casting.docx](https://github.com/limyeeseng/2.3-TypeCasting/files/8699465/1.Type_Casting.docx)
